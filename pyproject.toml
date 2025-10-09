@@ -1,0 +1,36 @@
+[tool.poetry]
+name = "tutor-reports"
+version = "0.1.0"
+description = "Automated generation and retrieval of Open edX instructor reports."
+authors = ["Tutor Reports Team <support@example.org>"]
+license = "MIT"
+readme = "README.md"
+packages = [{ include = "tutor_reports" }]
+
+[tool.poetry.dependencies]
+python =  ">=3.11,<3.12"
+click = "8.3.0"
+loguru = "^0.7.2"
+rich = "^13.7.0"
+apscheduler = "^3.10.4"
+tenacity = "^8.2.3"
+python-dotenv = "^1.0.1"
+tomli = { version = "^2.0.1", optional = true }
+requests = "^2.32.5"
+
+[tool.poetry.extras]
+toml = ["tomli"]
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.4"
+pytest-cov = "^4.1.0"
+flake8 = "^6.1.0"
+black = "^23.12.1"
+mypy = "^1.7.1"
+
+[tool.poetry.scripts]
+tutor-reports = "tutor_reports.cli:cli"
+
+[build-system]
+requires = ["poetry-core>=1.5.0"]
+build-backend = "poetry.core.masonry.api"

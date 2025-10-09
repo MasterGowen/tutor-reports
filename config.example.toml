@@ -1,0 +1,29 @@
+[lms]
+base_url = "http://local.openedx.io:8000"
+email = "root@example.com"
+password = "123"
+
+[storage]
+tutor_root = "/var/lib/tutor"
+output_subdir = "tutor-reports"
+retention_days = 0
+
+[reports]
+default = ["all"]
+days_ago = 7
+concurrency = 2
+task_timeout_seconds = 3600
+guess_after_seconds = 120
+fresh_hours = 12.0
+skip_missing_endpoint = true
+fail_fast = false
+
+[scheduler]
+enabled = true
+day_of_week = "sun"
+hour = 2
+minute = 0
+timezone = "Etc/GMT-5" # ASSUMPTION: соответствует UTC+5
+
+[logging]
+level = "INFO"
