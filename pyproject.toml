@@ -25,7 +25,7 @@ toml = ["tomli"]
 pytest = "^7.4.4"
 pytest-cov = "^4.1.0"
 flake8 = "^6.1.0"
-black = "^23.12.1"
+black = "^24.3.0"
 mypy = "^1.7.1"
 
 [tool.poetry.scripts]
